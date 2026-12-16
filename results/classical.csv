@@ -1,0 +1,73 @@
+model,test,participant,auc
+Logistic regression,"new people, same concepts","9, 10",0.6533155509665577
+Logistic regression,"new people, new concepts","9, 10",0.6316746790070753
+Logistic regression,"same person, new concepts",1,0.6679892793294793
+Logistic regression,"same person, new concepts",2,0.6627597269624573
+Logistic regression,"same person, new concepts",3,0.6504640715466222
+Logistic regression,"same person, new concepts",4,0.6970673803151948
+Logistic regression,"same person, new concepts",5,0.6361186383801616
+Logistic regression,"same person, new concepts",6,0.6814422091910906
+Logistic regression,"same person, new concepts",7,0.6874433106575963
+Logistic regression,"same person, new concepts",8,0.6867875752994801
+Logistic regression,"same person, new concepts",9,0.6364893550012598
+Logistic regression,"same person, new concepts",10,0.7253488550069562
+Ridge classifier,"new people, same concepts","9, 10",0.6541862697817311
+Ridge classifier,"new people, new concepts","9, 10",0.6342981976150113
+Ridge classifier,"same person, new concepts",1,0.6642566470262543
+Ridge classifier,"same person, new concepts",2,0.6734935503685504
+Ridge classifier,"same person, new concepts",3,0.6436268295196866
+Ridge classifier,"same person, new concepts",4,0.6858199886315348
+Ridge classifier,"same person, new concepts",5,0.64090834990348
+Ridge classifier,"same person, new concepts",6,0.682732291855614
+Ridge classifier,"same person, new concepts",7,0.6755485123342266
+Ridge classifier,"same person, new concepts",8,0.6794916490734224
+Ridge classifier,"same person, new concepts",9,0.6404652650667751
+Ridge classifier,"same person, new concepts",10,0.7136328898327546
+Linear discriminant analysis,"new people, same concepts","9, 10",0.6541912263780231
+Linear discriminant analysis,"new people, new concepts","9, 10",0.6343021956431785
+Linear discriminant analysis,"same person, new concepts",1,0.6641940285433314
+Linear discriminant analysis,"same person, new concepts",2,0.6734682694057694
+Linear discriminant analysis,"same person, new concepts",3,0.6435560823656061
+Linear discriminant analysis,"same person, new concepts",4,0.6857715920818088
+Linear discriminant analysis,"same person, new concepts",5,0.6408737286498416
+Linear discriminant analysis,"same person, new concepts",6,0.6827197929892981
+Linear discriminant analysis,"same person, new concepts",7,0.6753341235484093
+Linear discriminant analysis,"same person, new concepts",8,0.6794441043083901
+Linear discriminant analysis,"same person, new concepts",9,0.640433012074511
+Linear discriminant analysis,"same person, new concepts",10,0.7134304022591696
+Gaussian naive Bayes,"new people, same concepts","9, 10",0.6495515090853096
+Gaussian naive Bayes,"new people, new concepts","9, 10",0.6409111411315652
+Gaussian naive Bayes,"same person, new concepts",1,0.6587426748661106
+Gaussian naive Bayes,"same person, new concepts",2,0.6234899334643362
+Gaussian naive Bayes,"same person, new concepts",3,0.6657666025977051
+Gaussian naive Bayes,"same person, new concepts",4,0.6407726009342498
+Gaussian naive Bayes,"same person, new concepts",5,0.6082612524688247
+Gaussian naive Bayes,"same person, new concepts",6,0.6444031996043296
+Gaussian naive Bayes,"same person, new concepts",7,0.6730791372026741
+Gaussian naive Bayes,"same person, new concepts",8,0.6810013029213018
+Gaussian naive Bayes,"same person, new concepts",9,0.619560172335343
+Gaussian naive Bayes,"same person, new concepts",10,0.6983751869279677
+Nearest centroid,"new people, same concepts","9, 10",0.6403279946709917
+Nearest centroid,"new people, new concepts","9, 10",0.6438434085755514
+Nearest centroid,"same person, new concepts",1,0.6619364739385398
+Nearest centroid,"same person, new concepts",2,0.6427152313688398
+Nearest centroid,"same person, new concepts",3,0.6658446482215814
+Nearest centroid,"same person, new concepts",4,0.6488109064983181
+Nearest centroid,"same person, new concepts",5,0.6168956490446008
+Nearest centroid,"same person, new concepts",6,0.6481930415263748
+Nearest centroid,"same person, new concepts",7,0.6717027954358896
+Nearest centroid,"same person, new concepts",8,0.677278021561298
+Nearest centroid,"same person, new concepts",9,0.6231931128155961
+Nearest centroid,"same person, new concepts",10,0.7039325282685781
+Neural network (MLP),"new people, same concepts","9, 10",0.6753489816194734
+Neural network (MLP),"new people, new concepts","9, 10",0.636528422970134
+Neural network (MLP),"same person, new concepts",1,0.6355142107291856
+Neural network (MLP),"same person, new concepts",2,0.6529269033063676
+Neural network (MLP),"same person, new concepts",3,0.673281177856804
+Neural network (MLP),"same person, new concepts",4,0.6737894219293536
+Neural network (MLP),"same person, new concepts",5,0.647693746598948
+Neural network (MLP),"same person, new concepts",6,0.6737995561590024
+Neural network (MLP),"same person, new concepts",7,0.6704655552060397
+Neural network (MLP),"same person, new concepts",8,0.6115889829157564
+Neural network (MLP),"same person, new concepts",9,0.6141894980365543
+Neural network (MLP),"same person, new concepts",10,0.6964391103197431

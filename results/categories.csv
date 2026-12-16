@@ -1,0 +1,53 @@
+category,examples,auc
+dessert,2,0.923
+bird,2,0.884
+candy,2,0.873
+mammal,10,0.862
+headwear,2,0.828
+outerwear,3,0.827
+fruit,8,0.826
+farm animal,1,0.824
+furniture,6,0.795
+toy,5,0.791
+body part,4,0.79
+game,3,0.784
+electronic device,10,0.743
+footwear,2,0.741
+vegetable,9,0.733
+food,54,0.708
+watercraft,4,0.702
+vehicle,7,0.691
+women's clothing,4,0.679
+home appliance,5,0.679
+lighting,3,0.676
+personal hygiene item,6,0.673
+plant,8,0.666
+animal,25,0.666
+breakfast food,5,0.656
+seafood,7,0.646
+clothing accessory,11,0.621
+musical instrument,8,0.614
+kitchen tool,3,0.613
+tool,15,0.604
+school supply,4,0.6
+clothing,18,0.599
+kitchen appliance,6,0.597
+arts and crafts supply,11,0.595
+fastener,6,0.563
+condiment,6,0.562
+medical equipment,4,0.536
+scientific equipment,5,0.525
+office supply,3,0.522
+container,19,0.516
+home decor,6,0.514
+weapon,10,0.5
+part of car,6,0.482
+garden tool,3,0.479
+jewelry,3,0.473
+sea animal,8,0.466
+sports equipment,12,0.449
+safety equipment,3,0.425
+protective clothing,1,0.408
+hardware,11,0.389
+drink,1,0.344
+construction equipment,3,0.315

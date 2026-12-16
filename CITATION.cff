@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: eeg2concept
+message: If you use this code, cite it as below. Also cite the THINGS-EEG2 dataset.
+type: software
+authors:
+  - given-names: Cem
+    family-names: Pehlivan
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/cemphlvn/eeg2concept
+url: https://cem.pehlivan.ai/eeg2concept
+keywords:
+  - EEG
+  - brain decoding
+  - quantum machine learning
+  - quantum kernel
+  - THINGS-EEG2
+references:
+  - type: article
+    title: A large and rich EEG dataset for modeling human visual object recognition
+    authors:
+      - given-names: Alessandro T.
+        family-names: Gifford
+      - given-names: Kshitij
+        family-names: Dwivedi
+      - given-names: Gemma
+        family-names: Roig
+      - given-names: Radoslaw M.
+        family-names: Cichy
+    journal: NeuroImage
+    volume: 264
+    start: 119754
+    year: 2022
+    doi: 10.1016/j.neuroimage.2022.119754

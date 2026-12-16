@@ -1,0 +1,13 @@
+test,model,responses,auc,low,high,highest shuffled auc
+"same person, new concepts","Logistic regression, 368 features",150,0.7,0.63,0.775,
+"same person, new concepts","Logistic regression, 14 features",150,0.669,0.612,0.751,
+"same person, new concepts","Quantum, simulator",150,0.702,0.636,0.761,
+"same person, new concepts","Quantum, IBM processor",150,0.7,0.619,0.747,0.62
+"new people, same concepts","Logistic regression, 368 features",150,0.723,0.669,0.798,
+"new people, same concepts","Logistic regression, 14 features",150,0.706,0.631,0.783,
+"new people, same concepts","Quantum, simulator",150,0.686,0.612,0.769,
+"new people, same concepts","Quantum, IBM processor",150,0.624,0.576,0.732,0.597
+"new people, new concepts","Logistic regression, 368 features",300,0.629,0.612,0.715,
+"new people, new concepts","Logistic regression, 14 features",300,0.654,0.613,0.72,
+"new people, new concepts","Quantum, simulator",300,0.666,0.627,0.729,
+"new people, new concepts","Quantum, IBM processor",300,0.634,0.589,0.696,0.574

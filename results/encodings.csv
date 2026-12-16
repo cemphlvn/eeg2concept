@@ -1,0 +1,651 @@
+draw,category,encoding,auc
+0,animal,"angle, 14 qubits",0.6999527272727274
+0,animal,"dense angle, 7 qubits",0.687076
+0,animal,"amplitude, 4 qubits",0.6910989090909091
+0,animal,"amplitude and phase, 3 qubits",0.6944116363636363
+0,animal,classical RBF kernel,0.6979389090909089
+0,arts and crafts supply,"angle, 14 qubits",0.4934262711864408
+0,arts and crafts supply,"dense angle, 7 qubits",0.47682203389830513
+0,arts and crafts supply,"amplitude, 4 qubits",0.5604966101694915
+0,arts and crafts supply,"amplitude and phase, 3 qubits",0.5319898305084746
+0,arts and crafts supply,classical RBF kernel,0.5029728813559322
+0,body part,"angle, 14 qubits",0.9423015202702703
+0,body part,"dense angle, 7 qubits",0.9384163851351351
+0,body part,"amplitude, 4 qubits",0.9470755912162162
+0,body part,"amplitude and phase, 3 qubits",0.9349324324324324
+0,body part,classical RBF kernel,0.9440456081081081
+0,breakfast food,"angle, 14 qubits",0.6729898648648648
+0,breakfast food,"dense angle, 7 qubits",0.6762394425675675
+0,breakfast food,"amplitude, 4 qubits",0.6830859375
+0,breakfast food,"amplitude and phase, 3 qubits",0.6698289695945946
+0,breakfast food,classical RBF kernel,0.6885092905405404
+0,clothing,"angle, 14 qubits",0.571078385465443
+0,clothing,"dense angle, 7 qubits",0.5875477617531373
+0,clothing,"amplitude, 4 qubits",0.5879162764562651
+0,clothing,"amplitude and phase, 3 qubits",0.5902203127926577
+0,clothing,classical RBF kernel,0.5910751076980707
+0,construction equipment,"angle, 14 qubits",0.5647730152027027
+0,construction equipment,"dense angle, 7 qubits",0.5618918918918919
+0,construction equipment,"amplitude, 4 qubits",0.5006102195945946
+0,construction equipment,"amplitude and phase, 3 qubits",0.5417060810810811
+0,construction equipment,classical RBF kernel,0.5945143581081082
+0,container,"angle, 14 qubits",0.5776520467836257
+0,container,"dense angle, 7 qubits",0.5391254385964912
+0,container,"amplitude, 4 qubits",0.5481795321637427
+0,container,"amplitude and phase, 3 qubits",0.5645046783625731
+0,container,classical RBF kernel,0.576345029239766
+0,dessert,"angle, 14 qubits",0.6000807823129253
+0,dessert,"dense angle, 7 qubits",0.5918253968253968
+0,dessert,"amplitude, 4 qubits",0.6018204365079365
+0,dessert,"amplitude and phase, 3 qubits",0.5864880952380952
+0,dessert,classical RBF kernel,0.5951119614512471
+0,electronic device,"angle, 14 qubits",0.559312641723356
+0,electronic device,"dense angle, 7 qubits",0.561594387755102
+0,electronic device,"amplitude, 4 qubits",0.6077480158730159
+0,electronic device,"amplitude and phase, 3 qubits",0.601764455782313
+0,electronic device,classical RBF kernel,0.6163704648526076
+0,fastener,"angle, 14 qubits",0.6158336900684932
+0,fastener,"dense angle, 7 qubits",0.6202183219178081
+0,fastener,"amplitude, 4 qubits",0.6496489726027398
+0,fastener,"amplitude and phase, 3 qubits",0.6381335616438356
+0,fastener,classical RBF kernel,0.6262895976027397
+0,food,"angle, 14 qubits",0.571469407530454
+0,food,"dense angle, 7 qubits",0.693813445921004
+0,food,"amplitude, 4 qubits",0.6860748892580288
+0,food,"amplitude and phase, 3 qubits",0.6528682170542635
+0,food,classical RBF kernel,0.6957908822443707
+0,furniture,"angle, 14 qubits",0.628456240858118
+0,furniture,"dense angle, 7 qubits",0.6286073866406632
+0,furniture,"amplitude, 4 qubits",0.5311457825450999
+0,furniture,"amplitude and phase, 3 qubits",0.6158410531448074
+0,furniture,classical RBF kernel,0.6308044856167724
+0,hardware,"angle, 14 qubits",0.6034045832216564
+0,hardware,"dense angle, 7 qubits",0.6122956311980703
+0,hardware,"amplitude, 4 qubits",0.6037778075582954
+0,hardware,"amplitude and phase, 3 qubits",0.6109829804342
+0,hardware,classical RBF kernel,0.6131720718306085
+0,home appliance,"angle, 14 qubits",0.5533508474576272
+0,home appliance,"dense angle, 7 qubits",0.5318559322033898
+0,home appliance,"amplitude, 4 qubits",0.4827457627118644
+0,home appliance,"amplitude and phase, 3 qubits",0.5558381355932203
+0,home appliance,classical RBF kernel,0.5739101694915254
+0,home decor,"angle, 14 qubits",0.5373903039383562
+0,home decor,"dense angle, 7 qubits",0.5494713184931507
+0,home decor,"amplitude, 4 qubits",0.47453339041095893
+0,home decor,"amplitude and phase, 3 qubits",0.5353146404109589
+0,home decor,classical RBF kernel,0.5177622003424658
+0,mammal,"angle, 14 qubits",0.7818736237810633
+0,mammal,"dense angle, 7 qubits",0.787385184020132
+0,mammal,"amplitude, 4 qubits",0.7932101289713747
+0,mammal,"amplitude and phase, 3 qubits",0.7879427492922301
+0,mammal,classical RBF kernel,0.7887661214218308
+0,musical instrument,"angle, 14 qubits",0.5093327702702702
+0,musical instrument,"dense angle, 7 qubits",0.49166173986486483
+0,musical instrument,"amplitude, 4 qubits",0.5521706081081081
+0,musical instrument,"amplitude and phase, 3 qubits",0.5459396114864865
+0,musical instrument,classical RBF kernel,0.5344235641891891
+0,office supply,"angle, 14 qubits",0.6747653583617748
+0,office supply,"dense angle, 7 qubits",0.6702596294490493
+0,office supply,"amplitude, 4 qubits",0.5992357386640663
+0,office supply,"amplitude and phase, 3 qubits",0.5981630911750366
+0,office supply,classical RBF kernel,0.6807057532910775
+0,plant,"angle, 14 qubits",0.6791170634920635
+0,plant,"dense angle, 7 qubits",0.6962429138321995
+0,plant,"amplitude, 4 qubits",0.6812018140589569
+0,plant,"amplitude and phase, 3 qubits",0.6951204648526077
+0,plant,classical RBF kernel,0.6852012471655328
+0,school supply,"angle, 14 qubits",0.5903547731164384
+0,school supply,"dense angle, 7 qubits",0.6067289169520549
+0,school supply,"amplitude, 4 qubits",0.4990667808219178
+0,school supply,"amplitude and phase, 3 qubits",0.612242080479452
+0,school supply,classical RBF kernel,0.6052236729452054
+0,sports equipment,"angle, 14 qubits",0.494564426369863
+0,sports equipment,"dense angle, 7 qubits",0.5310017123287671
+0,sports equipment,"amplitude, 4 qubits",0.5059589041095891
+0,sports equipment,"amplitude and phase, 3 qubits",0.505447345890411
+0,sports equipment,classical RBF kernel,0.5037553510273973
+0,tool,"angle, 14 qubits",0.5856181048069347
+0,tool,"dense angle, 7 qubits",0.6038775610717101
+0,tool,"amplitude, 4 qubits",0.5710840228526398
+0,tool,"amplitude and phase, 3 qubits",0.618960303388495
+0,tool,classical RBF kernel,0.5992681245074862
+0,toy,"angle, 14 qubits",0.564109977324263
+0,toy,"dense angle, 7 qubits",0.5153514739229026
+0,toy,"amplitude, 4 qubits",0.5371541950113379
+0,toy,"amplitude and phase, 3 qubits",0.5472137188208617
+0,toy,classical RBF kernel,0.5630116213151928
+0,vegetable,"angle, 14 qubits",0.6652848639455783
+0,vegetable,"dense angle, 7 qubits",0.6376162131519275
+0,vegetable,"amplitude, 4 qubits",0.6089229024943311
+0,vegetable,"amplitude and phase, 3 qubits",0.5894472789115646
+0,vegetable,classical RBF kernel,0.6353599773242631
+0,vehicle,"angle, 14 qubits",0.6095271551724138
+0,vehicle,"dense angle, 7 qubits",0.5847112068965518
+0,vehicle,"amplitude, 4 qubits",0.5866370689655173
+0,vehicle,"amplitude and phase, 3 qubits",0.6175655172413793
+0,vehicle,classical RBF kernel,0.601798275862069
+0,weapon,"angle, 14 qubits",0.5519000572737687
+0,weapon,"dense angle, 7 qubits",0.5075501145475372
+0,weapon,"amplitude, 4 qubits",0.5203732340588011
+0,weapon,"amplitude and phase, 3 qubits",0.5603465063001145
+0,weapon,classical RBF kernel,0.5527596410843832
+1,animal,"angle, 14 qubits",0.7174212184873949
+1,animal,"dense angle, 7 qubits",0.7068247767857142
+1,animal,"amplitude, 4 qubits",0.7187439272584034
+1,animal,"amplitude and phase, 3 qubits",0.7123581932773109
+1,animal,classical RBF kernel,0.719600512079832
+1,arts and crafts supply,"angle, 14 qubits",0.5160813148788927
+1,arts and crafts supply,"dense angle, 7 qubits",0.4919675998741742
+1,arts and crafts supply,"amplitude, 4 qubits",0.5114540736080528
+1,arts and crafts supply,"amplitude and phase, 3 qubits",0.544756999056307
+1,arts and crafts supply,classical RBF kernel,0.529635891789871
+1,body part,"angle, 14 qubits",0.8457686440677965
+1,body part,"dense angle, 7 qubits",0.8820262711864406
+1,body part,"amplitude, 4 qubits",0.8698627118644068
+1,body part,"amplitude and phase, 3 qubits",0.8830779661016949
+1,body part,classical RBF kernel,0.880715254237288
+1,breakfast food,"angle, 14 qubits",0.6945989761092151
+1,breakfast food,"dense angle, 7 qubits",0.6931472452462214
+1,breakfast food,"amplitude, 4 qubits",0.707425036567528
+1,breakfast food,"amplitude and phase, 3 qubits",0.6785202340321794
+1,breakfast food,classical RBF kernel,0.6830753291077523
+1,clothing,"angle, 14 qubits",0.5997418655984303
+1,clothing,"dense angle, 7 qubits",0.5994089274035317
+1,clothing,"amplitude, 4 qubits",0.5867237573577502
+1,clothing,"amplitude and phase, 3 qubits",0.6093801095487247
+1,clothing,classical RBF kernel,0.5748855461085677
+1,construction equipment,"angle, 14 qubits",0.5701884920634921
+1,construction equipment,"dense angle, 7 qubits",0.55921910430839
+1,construction equipment,"amplitude, 4 qubits",0.5648653628117913
+1,construction equipment,"amplitude and phase, 3 qubits",0.5601488095238095
+1,construction equipment,classical RBF kernel,0.5615745464852608
+1,container,"angle, 14 qubits",0.5233239460658816
+1,container,"dense angle, 7 qubits",0.5029550691244239
+1,container,"amplitude, 4 qubits",0.5179554958183991
+1,container,"amplitude and phase, 3 qubits",0.5235283324799453
+1,container,classical RBF kernel,0.5226365420720259
+1,dessert,"angle, 14 qubits",0.5764165712103857
+1,dessert,"dense angle, 7 qubits",0.5461860442917144
+1,dessert,"amplitude, 4 qubits",0.6070313096601757
+1,dessert,"amplitude and phase, 3 qubits",0.5846558801069109
+1,dessert,classical RBF kernel,0.5927310042000764
+1,electronic device,"angle, 14 qubits",0.5734452586206897
+1,electronic device,"dense angle, 7 qubits",0.5527301724137931
+1,electronic device,"amplitude, 4 qubits",0.6154823275862069
+1,electronic device,"amplitude and phase, 3 qubits",0.6407232758620689
+1,electronic device,classical RBF kernel,0.642451724137931
+1,fastener,"angle, 14 qubits",0.4865639172335601
+1,fastener,"dense angle, 7 qubits",0.48892857142857143
+1,fastener,"amplitude, 4 qubits",0.5047321428571429
+1,fastener,"amplitude and phase, 3 qubits",0.48616780045351476
+1,fastener,classical RBF kernel,0.4786380385487529
+1,food,"angle, 14 qubits",0.6495860314523589
+1,food,"dense angle, 7 qubits",0.6596078967286183
+1,food,"amplitude, 4 qubits",0.6573631317803382
+1,food,"amplitude and phase, 3 qubits",0.6565556933815491
+1,food,classical RBF kernel,0.655296652930788
+1,furniture,"angle, 14 qubits",0.5332351290684623
+1,furniture,"dense angle, 7 qubits",0.6317031425364759
+1,furniture,"amplitude, 4 qubits",0.5507182940516273
+1,furniture,"amplitude and phase, 3 qubits",0.5485381593714926
+1,furniture,classical RBF kernel,0.5331060606060607
+1,hardware,"angle, 14 qubits",0.48663127200704226
+1,hardware,"dense angle, 7 qubits",0.5148481514084506
+1,hardware,"amplitude, 4 qubits",0.5474499339788732
+1,hardware,"amplitude and phase, 3 qubits",0.5290636003521126
+1,hardware,classical RBF kernel,0.5433566241197183
+1,home appliance,"angle, 14 qubits",0.6081872881355932
+1,home appliance,"dense angle, 7 qubits",0.636642372881356
+1,home appliance,"amplitude, 4 qubits",0.5567677966101695
+1,home appliance,"amplitude and phase, 3 qubits",0.5891084745762711
+1,home appliance,classical RBF kernel,0.677906779661017
+1,home decor,"angle, 14 qubits",0.5095079228713248
+1,home decor,"dense angle, 7 qubits",0.4811449980908744
+1,home decor,"amplitude, 4 qubits",0.5045112638411607
+1,home decor,"amplitude and phase, 3 qubits",0.5218852615502101
+1,home decor,classical RBF kernel,0.5408696067201222
+1,mammal,"angle, 14 qubits",0.7798979145854146
+1,mammal,"dense angle, 7 qubits",0.7519586663336663
+1,mammal,"amplitude, 4 qubits",0.7792323301698303
+1,mammal,"amplitude and phase, 3 qubits",0.7668287962037963
+1,mammal,classical RBF kernel,0.7783728771228772
+1,musical instrument,"angle, 14 qubits",0.4777384960718294
+1,musical instrument,"dense angle, 7 qubits",0.4763369809203143
+1,musical instrument,"amplitude, 4 qubits",0.4834848484848485
+1,musical instrument,"amplitude and phase, 3 qubits",0.5269753086419753
+1,musical instrument,classical RBF kernel,0.45205667789001125
+1,office supply,"angle, 14 qubits",0.5906440033783783
+1,office supply,"dense angle, 7 qubits",0.5865329391891893
+1,office supply,"amplitude, 4 qubits",0.6063978040540541
+1,office supply,"amplitude and phase, 3 qubits",0.6034607263513514
+1,office supply,classical RBF kernel,0.6029201858108109
+1,plant,"angle, 14 qubits",0.6389041385135135
+1,plant,"dense angle, 7 qubits",0.6932791385135135
+1,plant,"amplitude, 4 qubits",0.6372233952702703
+1,plant,"amplitude and phase, 3 qubits",0.6774429898648648
+1,plant,classical RBF kernel,0.6402111486486487
+1,school supply,"angle, 14 qubits",0.6113175675675676
+1,school supply,"dense angle, 7 qubits",0.6046874999999999
+1,school supply,"amplitude, 4 qubits",0.5969816300675675
+1,school supply,"amplitude and phase, 3 qubits",0.5956228885135135
+1,school supply,classical RBF kernel,0.6147043918918919
+1,sports equipment,"angle, 14 qubits",0.5861429988662131
+1,sports equipment,"dense angle, 7 qubits",0.5792332766439909
+1,sports equipment,"amplitude, 4 qubits",0.5475510204081633
+1,sports equipment,"amplitude and phase, 3 qubits",0.562593537414966
+1,sports equipment,classical RBF kernel,0.6002366780045352
+1,tool,"angle, 14 qubits",0.5500027508802817
+1,tool,"dense angle, 7 qubits",0.5642743177816902
+1,tool,"amplitude, 4 qubits",0.5803433098591549
+1,tool,"amplitude and phase, 3 qubits",0.5509171434859155
+1,tool,classical RBF kernel,0.5732086267605634
+1,toy,"angle, 14 qubits",0.5637259070294784
+1,toy,"dense angle, 7 qubits",0.5563690476190476
+1,toy,"amplitude, 4 qubits",0.5690164399092971
+1,toy,"amplitude and phase, 3 qubits",0.5689810090702947
+1,toy,classical RBF kernel,0.550265022675737
+1,vegetable,"angle, 14 qubits",0.6242257063356165
+1,vegetable,"dense angle, 7 qubits",0.5830864726027397
+1,vegetable,"amplitude, 4 qubits",0.5914843750000001
+1,vegetable,"amplitude and phase, 3 qubits",0.5716095890410959
+1,vegetable,classical RBF kernel,0.6078735017123288
+1,vehicle,"angle, 14 qubits",0.5880753291077523
+1,vehicle,"dense angle, 7 qubits",0.5867662116040955
+1,vehicle,"amplitude, 4 qubits",0.5882276938078985
+1,vehicle,"amplitude and phase, 3 qubits",0.6030424183325207
+1,vehicle,classical RBF kernel,0.5794758654314968
+1,weapon,"angle, 14 qubits",0.49842545351473927
+1,weapon,"dense angle, 7 qubits",0.4846527777777777
+1,weapon,"amplitude, 4 qubits",0.5096258503401361
+1,weapon,"amplitude and phase, 3 qubits",0.5254761904761904
+1,weapon,classical RBF kernel,0.5522378117913832
+2,animal,"angle, 14 qubits",0.6924708731049972
+2,animal,"dense angle, 7 qubits",0.6712364893318361
+2,animal,"amplitude, 4 qubits",0.6487331555306007
+2,animal,"amplitude and phase, 3 qubits",0.6929963854576081
+2,animal,classical RBF kernel,0.660045971364402
+2,arts and crafts supply,"angle, 14 qubits",0.5435798373287671
+2,arts and crafts supply,"dense angle, 7 qubits",0.5818664383561645
+2,arts and crafts supply,"amplitude, 4 qubits",0.6063891267123288
+2,arts and crafts supply,"amplitude and phase, 3 qubits",0.5253413955479452
+2,arts and crafts supply,classical RBF kernel,0.5580190496575342
+2,body part,"angle, 14 qubits",0.8885948129251701
+2,body part,"dense angle, 7 qubits",0.8886989795918367
+2,body part,"amplitude, 4 qubits",0.8686040249433106
+2,body part,"amplitude and phase, 3 qubits",0.8814002267573696
+2,body part,classical RBF kernel,0.8728472222222222
+2,breakfast food,"angle, 14 qubits",0.6591358024691357
+2,breakfast food,"dense angle, 7 qubits",0.6946254208754209
+2,breakfast food,"amplitude, 4 qubits",0.6799074074074074
+2,breakfast food,"amplitude and phase, 3 qubits",0.658641975308642
+2,breakfast food,classical RBF kernel,0.663742985409652
+2,clothing,"angle, 14 qubits",0.5852415178571428
+2,clothing,"dense angle, 7 qubits",0.5861372767857143
+2,clothing,"amplitude, 4 qubits",0.5931073660714286
+2,clothing,"amplitude and phase, 3 qubits",0.5867330357142857
+2,clothing,classical RBF kernel,0.59521875
+2,construction equipment,"angle, 14 qubits",0.5230891047297298
+2,construction equipment,"dense angle, 7 qubits",0.5088038429054054
+2,construction equipment,"amplitude, 4 qubits",0.4658382601351352
+2,construction equipment,"amplitude and phase, 3 qubits",0.4837172719594594
+2,construction equipment,classical RBF kernel,0.5031313344594595
+2,container,"angle, 14 qubits",0.532094795334507
+2,container,"dense angle, 7 qubits",0.5439637433978872
+2,container,"amplitude, 4 qubits",0.5562114876760563
+2,container,"amplitude and phase, 3 qubits",0.548745048415493
+2,container,classical RBF kernel,0.5448101892605635
+2,dessert,"angle, 14 qubits",0.5969755993150686
+2,dessert,"dense angle, 7 qubits",0.5354419948630137
+2,dessert,"amplitude, 4 qubits",0.5888361515410958
+2,dessert,"amplitude and phase, 3 qubits",0.5845312500000001
+2,dessert,classical RBF kernel,0.5533497431506849
+2,electronic device,"angle, 14 qubits",0.6086980968858131
+2,electronic device,"dense angle, 7 qubits",0.618319833280906
+2,electronic device,"amplitude, 4 qubits",0.6007974205725071
+2,electronic device,"amplitude and phase, 3 qubits",0.6034531299150676
+2,electronic device,classical RBF kernel,0.5915154136520918
+2,fastener,"angle, 14 qubits",0.5625304729400292
+2,fastener,"dense angle, 7 qubits",0.5468113115553388
+2,fastener,"amplitude, 4 qubits",0.5615724037055094
+2,fastener,"amplitude and phase, 3 qubits",0.5723147245246222
+2,fastener,classical RBF kernel,0.5555058508044857
+2,food,"angle, 14 qubits",0.6831953568892046
+2,food,"dense angle, 7 qubits",0.6853388006036932
+2,food,"amplitude, 4 qubits",0.6790025745738636
+2,food,"amplitude and phase, 3 qubits",0.6821293501420455
+2,food,classical RBF kernel,0.6958946644176136
+2,furniture,"angle, 14 qubits",0.6226005607020967
+2,furniture,"dense angle, 7 qubits",0.612413456850317
+2,furniture,"amplitude, 4 qubits",0.6165132862018528
+2,furniture,"amplitude and phase, 3 qubits",0.6195234032179425
+2,furniture,classical RBF kernel,0.6229912237932717
+2,hardware,"angle, 14 qubits",0.5663300723666578
+2,hardware,"dense angle, 7 qubits",0.5630782632002144
+2,hardware,"amplitude, 4 qubits",0.5458965424819083
+2,hardware,"amplitude and phase, 3 qubits",0.5492729831144465
+2,hardware,classical RBF kernel,0.5643667917448405
+2,home appliance,"angle, 14 qubits",0.6284617259873233
+2,home appliance,"dense angle, 7 qubits",0.6294557532910776
+2,home appliance,"amplitude, 4 qubits",0.6286567528035105
+2,home appliance,"amplitude and phase, 3 qubits",0.6173525109702585
+2,home appliance,classical RBF kernel,0.6335409556313993
+2,home decor,"angle, 14 qubits",0.542830172413793
+2,home decor,"dense angle, 7 qubits",0.502405172413793
+2,home decor,"amplitude, 4 qubits",0.5342931034482759
+2,home decor,"amplitude and phase, 3 qubits",0.5454474137931035
+2,home decor,classical RBF kernel,0.540001724137931
+2,mammal,"angle, 14 qubits",0.7488708043981481
+2,mammal,"dense angle, 7 qubits",0.7248227719907407
+2,mammal,"amplitude, 4 qubits",0.752158203125
+2,mammal,"amplitude and phase, 3 qubits",0.7449609374999999
+2,mammal,classical RBF kernel,0.727218605324074
+2,musical instrument,"angle, 14 qubits",0.4747847457627119
+2,musical instrument,"dense angle, 7 qubits",0.544106779661017
+2,musical instrument,"amplitude, 4 qubits",0.5037050847457628
+2,musical instrument,"amplitude and phase, 3 qubits",0.514386440677966
+2,musical instrument,classical RBF kernel,0.49664745762711865
+2,office supply,"angle, 14 qubits",0.6536493764172335
+2,office supply,"dense angle, 7 qubits",0.6291539115646257
+2,office supply,"amplitude, 4 qubits",0.7169288548752835
+2,office supply,"amplitude and phase, 3 qubits",0.6984261621315192
+2,office supply,classical RBF kernel,0.6340235260770976
+2,plant,"angle, 14 qubits",0.7099987810823989
+2,plant,"dense angle, 7 qubits",0.6985884934178448
+2,plant,"amplitude, 4 qubits",0.6947769380789858
+2,plant,"amplitude and phase, 3 qubits",0.6915650901999024
+2,plant,classical RBF kernel,0.7050585080448561
+2,school supply,"angle, 14 qubits",0.5358021541950113
+2,school supply,"dense angle, 7 qubits",0.5627940759637189
+2,school supply,"amplitude, 4 qubits",0.5624659863945578
+2,school supply,"amplitude and phase, 3 qubits",0.6332185374149659
+2,school supply,classical RBF kernel,0.6329662698412699
+2,sports equipment,"angle, 14 qubits",0.5842554410080183
+2,sports equipment,"dense angle, 7 qubits",0.5901236158839251
+2,sports equipment,"amplitude, 4 qubits",0.5879228713249331
+2,sports equipment,"amplitude and phase, 3 qubits",0.5836115883925163
+2,sports equipment,classical RBF kernel,0.5789557082856052
+2,tool,"angle, 14 qubits",0.5390608946917808
+2,tool,"dense angle, 7 qubits",0.5305757705479452
+2,tool,"amplitude, 4 qubits",0.5336697345890411
+2,tool,"amplitude and phase, 3 qubits",0.5443332619863014
+2,tool,classical RBF kernel,0.5339458476027397
+2,toy,"angle, 14 qubits",0.6100687358276644
+2,toy,"dense angle, 7 qubits",0.6154591836734694
+2,toy,"amplitude, 4 qubits",0.6056646825396825
+2,toy,"amplitude and phase, 3 qubits",0.6081611394557824
+2,toy,classical RBF kernel,0.5885445011337869
+2,vegetable,"angle, 14 qubits",0.5931491525423729
+2,vegetable,"dense angle, 7 qubits",0.6377881355932203
+2,vegetable,"amplitude, 4 qubits",0.5798237288135594
+2,vegetable,"amplitude and phase, 3 qubits",0.6189745762711865
+2,vegetable,classical RBF kernel,0.6174983050847457
+2,vehicle,"angle, 14 qubits",0.5950031456432839
+2,vehicle,"dense angle, 7 qubits",0.5486237810632275
+2,vehicle,"amplitude, 4 qubits",0.5706299150676313
+2,vehicle,"amplitude and phase, 3 qubits",0.5774410191884239
+2,vehicle,classical RBF kernel,0.5956291286568103
+2,weapon,"angle, 14 qubits",0.5182412131519274
+2,weapon,"dense angle, 7 qubits",0.524032029478458
+2,weapon,"amplitude, 4 qubits",0.5527140022675737
+2,weapon,"amplitude and phase, 3 qubits",0.5668877551020408
+2,weapon,classical RBF kernel,0.5723256802721088
+3,animal,"angle, 14 qubits",0.6991924344686862
+3,animal,"dense angle, 7 qubits",0.6910226024172029
+3,animal,"amplitude, 4 qubits",0.7018164338408414
+3,animal,"amplitude and phase, 3 qubits",0.7104304661748548
+3,animal,classical RBF kernel,0.7107298697221787
+3,arts and crafts supply,"angle, 14 qubits",0.5309474576271186
+3,arts and crafts supply,"dense angle, 7 qubits",0.5435364406779661
+3,arts and crafts supply,"amplitude, 4 qubits",0.47165593220338975
+3,arts and crafts supply,"amplitude and phase, 3 qubits",0.4767542372881356
+3,arts and crafts supply,classical RBF kernel,0.4879186440677966
+3,body part,"angle, 14 qubits",0.8378061224489797
+3,body part,"dense angle, 7 qubits",0.8407043650793652
+3,body part,"amplitude, 4 qubits",0.8486550453514737
+3,body part,"amplitude and phase, 3 qubits",0.8377933673469388
+3,body part,classical RBF kernel,0.8268891723356009
+3,breakfast food,"angle, 14 qubits",0.6065244932432432
+3,breakfast food,"dense angle, 7 qubits",0.6217599239864865
+3,breakfast food,"amplitude, 4 qubits",0.6199514358108109
+3,breakfast food,"amplitude and phase, 3 qubits",0.6051161317567567
+3,breakfast food,classical RBF kernel,0.6129476351351351
+3,clothing,"angle, 14 qubits",0.6617569872359155
+3,clothing,"dense angle, 7 qubits",0.6653342319542254
+3,clothing,"amplitude, 4 qubits",0.6596954775528169
+3,clothing,"amplitude and phase, 3 qubits",0.6680837367957747
+3,clothing,classical RBF kernel,0.6575462147887324
+3,construction equipment,"angle, 14 qubits",0.5693642611683849
+3,construction equipment,"dense angle, 7 qubits",0.5081701030927834
+3,construction equipment,"amplitude, 4 qubits",0.5889117983963345
+3,construction equipment,"amplitude and phase, 3 qubits",0.5441113020236732
+3,construction equipment,classical RBF kernel,0.5704266895761742
+3,container,"angle, 14 qubits",0.5478977272727273
+3,container,"dense angle, 7 qubits",0.5367069980379333
+3,container,"amplitude, 4 qubits",0.5390790549378679
+3,container,"amplitude and phase, 3 qubits",0.5240606605624591
+3,container,classical RBF kernel,0.5424157946370177
+3,dessert,"angle, 14 qubits",0.5595650337837837
+3,dessert,"dense angle, 7 qubits",0.5435515202702702
+3,dessert,"amplitude, 4 qubits",0.5305975506756757
+3,dessert,"amplitude and phase, 3 qubits",0.4895988175675676
+3,dessert,classical RBF kernel,0.5910620777027026
+3,electronic device,"angle, 14 qubits",0.5529209104136354
+3,electronic device,"dense angle, 7 qubits",0.6377707337351901
+3,electronic device,"amplitude, 4 qubits",0.5709119725628767
+3,electronic device,"amplitude and phase, 3 qubits",0.5323581376013302
+3,electronic device,classical RBF kernel,0.6289487632508833
+3,fastener,"angle, 14 qubits",0.498764172335601
+3,fastener,"dense angle, 7 qubits",0.6083510487528345
+3,fastener,"amplitude, 4 qubits",0.5999376417233561
+3,fastener,"amplitude and phase, 3 qubits",0.5556079931972789
+3,fastener,classical RBF kernel,0.6189583333333333
+3,food,"angle, 14 qubits",0.6025589448865312
+3,food,"dense angle, 7 qubits",0.6105747126436781
+3,food,"amplitude, 4 qubits",0.6028981235877787
+3,food,"amplitude and phase, 3 qubits",0.6178519500933293
+3,food,classical RBF kernel,0.6385637095981924
+3,furniture,"angle, 14 qubits",0.544066722972973
+3,furniture,"dense angle, 7 qubits",0.5999714949324324
+3,furniture,"amplitude, 4 qubits",0.6030415962837837
+3,furniture,"amplitude and phase, 3 qubits",0.55125
+3,furniture,classical RBF kernel,0.603137668918919
+3,hardware,"angle, 14 qubits",0.6001321170179302
+3,hardware,"dense angle, 7 qubits",0.6032612456747404
+3,hardware,"amplitude, 4 qubits",0.5957148474363009
+3,hardware,"amplitude and phase, 3 qubits",0.5546744259201007
+3,hardware,classical RBF kernel,0.6109814407046241
+3,home appliance,"angle, 14 qubits",0.5587352195945946
+3,home appliance,"dense angle, 7 qubits",0.5575200591216216
+3,home appliance,"amplitude, 4 qubits",0.5330289273648648
+3,home appliance,"amplitude and phase, 3 qubits",0.499305320945946
+3,home appliance,classical RBF kernel,0.5598120777027027
+3,home decor,"angle, 14 qubits",0.5192716429911551
+3,home decor,"dense angle, 7 qubits",0.5567227284910212
+3,home decor,"amplitude, 4 qubits",0.554745041543822
+3,home decor,"amplitude and phase, 3 qubits",0.5076701956580005
+3,home decor,classical RBF kernel,0.5441744840525329
+3,mammal,"angle, 14 qubits",0.8005084795321636
+3,mammal,"dense angle, 7 qubits",0.8062771929824561
+3,mammal,"amplitude, 4 qubits",0.8056508771929825
+3,mammal,"amplitude and phase, 3 qubits",0.8047713450292397
+3,mammal,classical RBF kernel,0.8056906432748537
+3,musical instrument,"angle, 14 qubits",0.5575026755136986
+3,musical instrument,"dense angle, 7 qubits",0.5620473030821918
+3,musical instrument,"amplitude, 4 qubits",0.5585910744863014
+3,musical instrument,"amplitude and phase, 3 qubits",0.5226294948630137
+3,musical instrument,classical RBF kernel,0.5638794948630137
+3,office supply,"angle, 14 qubits",0.6825440677966101
+3,office supply,"dense angle, 7 qubits",0.608633898305085
+3,office supply,"amplitude, 4 qubits",0.7501305084745763
+3,office supply,"amplitude and phase, 3 qubits",0.5545322033898306
+3,office supply,classical RBF kernel,0.7066728813559322
+3,plant,"angle, 14 qubits",0.7425256849315068
+3,plant,"dense angle, 7 qubits",0.7472688356164385
+3,plant,"amplitude, 4 qubits",0.7504751712328767
+3,plant,"amplitude and phase, 3 qubits",0.769230522260274
+3,plant,classical RBF kernel,0.751027397260274
+3,school supply,"angle, 14 qubits",0.5771428571428571
+3,school supply,"dense angle, 7 qubits",0.5752217970521543
+3,school supply,"amplitude, 4 qubits",0.6511486678004536
+3,school supply,"amplitude and phase, 3 qubits",0.6289299886621316
+3,school supply,classical RBF kernel,0.6541539115646258
+3,sports equipment,"angle, 14 qubits",0.499622947689958
+3,sports equipment,"dense angle, 7 qubits",0.5025334096983581
+3,sports equipment,"amplitude, 4 qubits",0.5211855670103093
+3,sports equipment,"amplitude and phase, 3 qubits",0.4988306605574647
+3,sports equipment,classical RBF kernel,0.4670914471172203
+3,tool,"angle, 14 qubits",0.5603581646126761
+3,tool,"dense angle, 7 qubits",0.5129681998239437
+3,tool,"amplitude, 4 qubits",0.5498569542253521
+3,tool,"amplitude and phase, 3 qubits",0.564576914612676
+3,tool,classical RBF kernel,0.5182185299295774
+3,toy,"angle, 14 qubits",0.581886772260274
+3,toy,"dense angle, 7 qubits",0.5991095890410958
+3,toy,"amplitude, 4 qubits",0.567365154109589
+3,toy,"amplitude and phase, 3 qubits",0.5333657962328767
+3,toy,classical RBF kernel,0.6017776113013699
+3,vegetable,"angle, 14 qubits",0.6714358849341784
+3,vegetable,"dense angle, 7 qubits",0.6736488298391028
+3,vegetable,"amplitude, 4 qubits",0.6879534373476354
+3,vegetable,"amplitude and phase, 3 qubits",0.6782459775719162
+3,vegetable,classical RBF kernel,0.692714529497806
+3,vehicle,"angle, 14 qubits",0.5876567182817183
+3,vehicle,"dense angle, 7 qubits",0.5663661338661339
+3,vehicle,"amplitude, 4 qubits",0.5868737512487512
+3,vehicle,"amplitude and phase, 3 qubits",0.5955925324675324
+3,vehicle,classical RBF kernel,0.5869911338661339
+3,weapon,"angle, 14 qubits",0.4983703389830509
+3,weapon,"dense angle, 7 qubits",0.5661389830508475
+3,weapon,"amplitude, 4 qubits",0.4778152542372882
+3,weapon,"amplitude and phase, 3 qubits",0.49601186440677963
+3,weapon,classical RBF kernel,0.5602135593220339
+4,animal,"angle, 14 qubits",0.6805842881808194
+4,animal,"dense angle, 7 qubits",0.7051746193690159
+4,animal,"amplitude, 4 qubits",0.7140643148642285
+4,animal,"amplitude and phase, 3 qubits",0.7208024642913201
+4,animal,classical RBF kernel,0.7106054779469472
+4,arts and crafts supply,"angle, 14 qubits",0.4789393939393939
+4,arts and crafts supply,"dense angle, 7 qubits",0.5312878787878789
+4,arts and crafts supply,"amplitude, 4 qubits",0.5723681257014591
+4,arts and crafts supply,"amplitude and phase, 3 qubits",0.5566835016835017
+4,arts and crafts supply,classical RBF kernel,0.49574074074074076
+4,body part,"angle, 14 qubits",0.7712991021324355
+4,body part,"dense angle, 7 qubits",0.7459090909090909
+4,body part,"amplitude, 4 qubits",0.7584511784511784
+4,body part,"amplitude and phase, 3 qubits",0.7693476430976431
+4,body part,classical RBF kernel,0.7814814814814816
+4,breakfast food,"angle, 14 qubits",0.6231476757369614
+4,breakfast food,"dense angle, 7 qubits",0.5808149092970522
+4,breakfast food,"amplitude, 4 qubits",0.589469246031746
+4,breakfast food,"amplitude and phase, 3 qubits",0.615453514739229
+4,breakfast food,classical RBF kernel,0.616187641723356
+4,clothing,"angle, 14 qubits",0.7195520587076438
+4,clothing,"dense angle, 7 qubits",0.7246325847123718
+4,clothing,"amplitude, 4 qubits",0.7211857269503547
+4,clothing,"amplitude and phase, 3 qubits",0.7211502659574468
+4,clothing,classical RBF kernel,0.7275236406619385
+4,construction equipment,"angle, 14 qubits",0.6154917800453515
+4,construction equipment,"dense angle, 7 qubits",0.5468721655328798
+4,construction equipment,"amplitude, 4 qubits",0.5306235827664398
+4,construction equipment,"amplitude and phase, 3 qubits",0.5399858276643991
+4,construction equipment,classical RBF kernel,0.6242715419501133
+4,container,"angle, 14 qubits",0.4931198830409357
+4,container,"dense angle, 7 qubits",0.49289883040935667
+4,container,"amplitude, 4 qubits",0.45894678362573094
+4,container,"amplitude and phase, 3 qubits",0.5001760233918129
+4,container,classical RBF kernel,0.48791345029239763
+4,dessert,"angle, 14 qubits",0.6058514700267278
+4,dessert,"dense angle, 7 qubits",0.5882469453990072
+4,dessert,"amplitude, 4 qubits",0.5955359870179457
+4,dessert,"amplitude and phase, 3 qubits",0.573942344406262
+4,dessert,classical RBF kernel,0.6068279877815961
+4,electronic device,"angle, 14 qubits",0.5712362378106323
+4,electronic device,"dense angle, 7 qubits",0.5720847750865052
+4,electronic device,"amplitude, 4 qubits",0.6020946052217679
+4,electronic device,"amplitude and phase, 3 qubits",0.6212566844919787
+4,electronic device,classical RBF kernel,0.5677658068575023
+4,fastener,"angle, 14 qubits",0.6531576271186441
+4,fastener,"dense angle, 7 qubits",0.6227559322033899
+4,fastener,"amplitude, 4 qubits",0.6351491525423729
+4,fastener,"amplitude and phase, 3 qubits",0.6525813559322035
+4,fastener,classical RBF kernel,0.6746033898305085
+4,food,"angle, 14 qubits",0.6877797385620915
+4,food,"dense angle, 7 qubits",0.7027067538126361
+4,food,"amplitude, 4 qubits",0.691060239651416
+4,food,"amplitude and phase, 3 qubits",0.5896213507625272
+4,food,classical RBF kernel,0.6967300653594772
+4,furniture,"angle, 14 qubits",0.5873932203389831
+4,furniture,"dense angle, 7 qubits",0.556428813559322
+4,furniture,"amplitude, 4 qubits",0.5603050847457627
+4,furniture,"amplitude and phase, 3 qubits",0.5483118644067797
+4,furniture,classical RBF kernel,0.5819593220338983
+4,hardware,"angle, 14 qubits",0.5841879310344827
+4,hardware,"dense angle, 7 qubits",0.5848491379310344
+4,hardware,"amplitude, 4 qubits",0.5705318965517241
+4,hardware,"amplitude and phase, 3 qubits",0.5980185344827587
+4,hardware,classical RBF kernel,0.5894448275862069
+4,home appliance,"angle, 14 qubits",0.6415236470014627
+4,home appliance,"dense angle, 7 qubits",0.6394502681618723
+4,home appliance,"amplitude, 4 qubits",0.546142735251097
+4,home appliance,"amplitude and phase, 3 qubits",0.6238944417357386
+4,home appliance,classical RBF kernel,0.6421355436372501
+4,home decor,"angle, 14 qubits",0.5739206896551724
+4,home decor,"dense angle, 7 qubits",0.5604663793103448
+4,home decor,"amplitude, 4 qubits",0.5750987068965517
+4,home decor,"amplitude and phase, 3 qubits",0.5275844827586207
+4,home decor,classical RBF kernel,0.5751155172413793
+4,mammal,"angle, 14 qubits",0.8120592167348224
+4,mammal,"dense angle, 7 qubits",0.7936788298206985
+4,mammal,"amplitude, 4 qubits",0.7834208870714061
+4,mammal,"amplitude and phase, 3 qubits",0.7745454545454543
+4,mammal,classical RBF kernel,0.807681660899654
+4,musical instrument,"angle, 14 qubits",0.5534776182432433
+4,musical instrument,"dense angle, 7 qubits",0.6210240709459459
+4,musical instrument,"amplitude, 4 qubits",0.6355394847972974
+4,musical instrument,"amplitude and phase, 3 qubits",0.5890076013513513
+4,musical instrument,classical RBF kernel,0.640620777027027
+4,office supply,"angle, 14 qubits",0.6751393581081081
+4,office supply,"dense angle, 7 qubits",0.6691258445945945
+4,office supply,"amplitude, 4 qubits",0.6785969172297297
+4,office supply,"amplitude and phase, 3 qubits",0.6750401182432433
+4,office supply,classical RBF kernel,0.7189463682432431
+4,plant,"angle, 14 qubits",0.6844082155046319
+4,plant,"dense angle, 7 qubits",0.7016796684544124
+4,plant,"amplitude, 4 qubits",0.697198927352511
+4,plant,"amplitude and phase, 3 qubits",0.7013121647976597
+4,plant,classical RBF kernel,0.6990065821550463
+4,school supply,"angle, 14 qubits",0.6475506756756757
+4,school supply,"dense angle, 7 qubits",0.6647550675675675
+4,school supply,"amplitude, 4 qubits",0.680277660472973
+4,school supply,"amplitude and phase, 3 qubits",0.6900802364864865
+4,school supply,classical RBF kernel,0.6955194256756757
+4,sports equipment,"angle, 14 qubits",0.5294426724137931
+4,sports equipment,"dense angle, 7 qubits",0.4632491379310345
+4,sports equipment,"amplitude, 4 qubits",0.5292129310344827
+4,sports equipment,"amplitude and phase, 3 qubits",0.5343258620689655
+4,sports equipment,classical RBF kernel,0.5065275862068965
+4,tool,"angle, 14 qubits",0.5248245504495505
+4,tool,"dense angle, 7 qubits",0.5829283216783216
+4,tool,"amplitude, 4 qubits",0.5737896478521478
+4,tool,"amplitude and phase, 3 qubits",0.529138986013986
+4,tool,classical RBF kernel,0.5790821678321678
+4,toy,"angle, 14 qubits",0.6014695945945946
+4,toy,"dense angle, 7 qubits",0.5964231418918918
+4,toy,"amplitude, 4 qubits",0.5531334459459458
+4,toy,"amplitude and phase, 3 qubits",0.5465561655405405
+4,toy,classical RBF kernel,0.4970565878378378
+4,vegetable,"angle, 14 qubits",0.6353441722972972
+4,vegetable,"dense angle, 7 qubits",0.6789727618243244
+4,vegetable,"amplitude, 4 qubits",0.6741290118243243
+4,vegetable,"amplitude and phase, 3 qubits",0.6536412584459459
+4,vegetable,classical RBF kernel,0.6520924831081081
+4,vehicle,"angle, 14 qubits",0.6666114090687469
+4,vehicle,"dense angle, 7 qubits",0.6509410043881033
+4,vehicle,"amplitude, 4 qubits",0.6461555338859093
+4,vehicle,"amplitude and phase, 3 qubits",0.6398238664066309
+4,vehicle,classical RBF kernel,0.6597098976109215
+4,weapon,"angle, 14 qubits",0.4429648526077097
+4,weapon,"dense angle, 7 qubits",0.4762556689342403
+4,weapon,"amplitude, 4 qubits",0.46726757369614513
+4,weapon,"amplitude and phase, 3 qubits",0.433390731292517
+4,weapon,classical RBF kernel,0.4453429705215419
